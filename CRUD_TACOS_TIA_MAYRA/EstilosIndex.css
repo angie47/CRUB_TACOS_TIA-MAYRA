@@ -1,0 +1,166 @@
+/* Fondo general */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #fff2d5, #ffe8c3);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 40px;
+}
+
+/* Contenedor del CRUD */
+.contenedor-crud {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 2px solid #444;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+    padding: 35px 45px;
+    width: 800px;
+}
+
+/* Títulos */
+.contenedor-crud h2,
+.contenedor-crud h3 {
+    text-align: center;
+    color: #c26e00;
+    margin-bottom: 25px;
+}
+
+/* Formulario */
+.formulario-pedidos label {
+    display: block;
+    margin-top: 16px;
+    margin-bottom: 6px;
+    color: #7a4e00;
+    font-weight: 500;
+}
+
+.formulario-pedidos input,
+.formulario-pedidos select,
+.formulario-pedidos textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #f4cd99;
+    background-color: #fffaf0;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    resize: none;
+}
+
+/* Botones de acción */
+.botones-formulario {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.botones-formulario button {
+    flex: 1;
+    padding: 12px;
+    background-color: #ffc77c;
+    color: #4c2f00;
+    font-weight: bold;
+    font-size: 15px;
+    border: 2px solid #333;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.1s ease;
+}
+
+.botones-formulario button:hover {
+    background-color: #ffb556;
+    transform: scale(1.02);
+}
+
+/* Tabla */
+table {
+    width: 100%;
+    max-width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background-color: #fffaf0;
+    border: 1px solid #e2c9a1;
+    overflow-x: auto;
+    display: block;
+}
+
+table thead {
+    background-color: #ffc77c;
+    color: #4c2f00;
+}
+
+table th,
+table td {
+    padding: 12px;
+    border: 1px solid #e2c9a1;
+    text-align: left;
+    font-size: 14px;
+}
+
+/* Logotipo en la esquina */
+.logo-esquina {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Campo de búsqueda */
+.campo-busqueda {
+    padding: 12px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #f4cd99;
+    background-color: #fffaf0;
+    box-sizing: border-box;
+    margin-right: 10px;
+    width: 60%;
+}
+
+/* Botón de búsqueda */
+.boton-buscar {
+    padding: 12px 20px;
+    background-color: #ffc77c;
+    color: #4c2f00;
+    font-weight: bold;
+    font-size: 15px;
+    border: 2px solid #333;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.1s ease;
+}
+
+.boton-buscar:hover {
+    background-color: #ffb556;
+    transform: scale(1.02);
+}
+
+/* Botón de registrarse */
+.boton-registrarse {
+    padding: 12px 20px;
+    background-color: #ffc77c;
+    color: #4c2f00;
+    font-weight: bold;
+    font-size: 15px;
+    border: 2px solid #333;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.1s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.boton-registrarse:hover {
+    background-color: #ffb556;
+    transform: scale(1.02);
+}

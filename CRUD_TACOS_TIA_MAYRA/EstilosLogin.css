@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #fff2d5, #ffe8c3);
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 40px 45px;
+  border-radius: 12px;
+  border: 2px solid #444;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+  width: 360px;
+  text-align: center;
+}
+
+.logo {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.eslogan {
+  font-style: italic;
+  color: #7a4e00;
+  font-size: 14px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.login-container h2 {
+  margin-bottom: 25px;
+  color: #c26e00;
+  font-size: 20px;
+}
+
+.login-container label {
+  display: block;
+  text-align: left;
+  margin: 16px 0 6px;
+  color: #7a4e00;
+  font-weight: 500;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #f4cd99;
+  border-radius: 6px;
+  background-color: #fffaf0;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 18px;
+  background-color: #ffc77c;
+  border: 2px solid #333;
+  border-radius: 6px;
+  color: #4c2f00;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.1s ease;
+}
+
+.login-container button[type="button"] {
+  background-color: #f3b59f;
+  color: #612f00;
+}
+
+.login-container button[type="button"]:hover {
+  background-color: #e29983;
+}
+
+.login-container button:hover {
+  background-color: #ffb556;
+  transform: scale(1.02);
+}
+
+.login-container p {
+  margin-top: 20px;
+  color: red;
+  font-size: 0.9em;
+}
+
+.boton-crear-cuenta {
+  display: block;
+  margin-top: 20px;
+  text-align: center;
+  background-color: #ffc77c;
+  color: #4c2f00;
+  font-weight: bold;
+  border: 2px solid #333;
+  padding: 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 15px;
+  transition: background 0.3s ease, transform 0.1s ease;
+}
+
+.boton-crear-cuenta:hover {
+  background-color: #ffb556;
+  transform: scale(1.02);
+}
+
+.boton-salir {
+  display: block;
+  margin-top: 12px;
+  text-align: center;
+  background-color: #f3b59f;
+  color: #612f00;
+  font-weight: bold;
+  border: 2px solid #333;
+  padding: 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 15px;
+  transition: background 0.3s ease, transform 0.1s ease;
+}
+
+.boton-salir:hover {
+  background-color: #e29983;
+  transform: scale(1.02);
+}
